@@ -19,7 +19,7 @@ func test(i int ) {
 
 func main() {
 	var wg sync.WaitGroup
-	for i := 0; i < 10000; i++ {
+	for i := range 10000 {
 		wg.Go(func() {
             test(i)
         })
