@@ -70,5 +70,5 @@ Thread count: 80 execution time: 2410milis
 Thread count: 90 execution time: 2947milis
 Thread count: 100 execution time: 3040milis
 
-Que peut-on en conclure? Le temps d'exécution dépend du nombre de goroutines.
+Que peut-on en conclure? Le temps d'exécution dépend du nombre de threads.
 */
